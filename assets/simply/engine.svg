@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="677" viewBox="0 0 760 677" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="612" viewBox="0 0 760 612" role="img" aria-labelledby="title desc">
 <title id="title">Intelligence. In motion. — SIM Engine</title>
 <desc id="desc">An animated glass automation engine with a metallic conveyor and a floating SIM.bot. Raw data cards enter the machine, a light scans them, and validated results and charts emerge. APIs, SQL and files become insights and actions.</desc>
 <defs>
@@ -44,7 +44,7 @@
 @keyframes accentC{50%{stop-color:#346bd3}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.in,.out{opacity:1;transform:none}.result-check{opacity:1}.result-chart{opacity:0}}
 </style></defs>
-<rect width="760" height="677" rx="20" fill="url(#ambient)"/>
+<rect width="760" height="612" rx="20" fill="url(#ambient)"/>
 <g class="sans" text-anchor="middle"><text x="380" y="43" font-size="12" font-weight="600" letter-spacing="1.5" fill="#787783">INTRODUCING THE ENGINE</text>
 <text x="380" y="103" font-size="54" font-weight="750" letter-spacing="-2.8" fill="#1d1d1f">Intelligence.</text>
 <text x="380" y="159" font-size="54" font-weight="750" letter-spacing="-2.8" fill="url(#accent)">In motion.</text>
@@ -63,11 +63,9 @@
 <path d="M172 114Q172 102 184 102H280" fill="none" stroke="#fff" stroke-width="2"/>
 <rect x="177" y="121" width="106" height="84" rx="13" fill="#c1c3df" opacity=".6" stroke="#fff"/>
 <rect x="183" y="127" width="95" height="72" rx="10" fill="#25263b"/>
-<g clip-path="url(#scanClip)"><circle cx="230.5" cy="162" r="29" fill="url(#core)" class="glow"/><circle cx="230.5" cy="162" r="17" fill="none" stroke="#b7b1ff" opacity=".75"/><path d="M209 162h43m-21-21v42" stroke="#c3bfff" stroke-width=".8" opacity=".5"/><g class="scan"><rect x="184" y="151" width="94" height="12" fill="url(#signal)" opacity=".38" filter="url(#soft)"/><path d="M184 157H278" stroke="#d9d8ff" stroke-width="1.8"/></g></g>
-<text x="230" y="114" text-anchor="middle" fill="#6c6b88" class="sans" font-size="7.5" font-weight="600" letter-spacing="1.5">SIM / ENGINE</text>
+<g clip-path="url(#scanClip)"><circle cx="230.5" cy="162" r="29" fill="url(#core)" class="glow"/><circle cx="230.5" cy="162" r="17" fill="none" stroke="#b7b1ff" opacity=".75"/><g class="scan"><rect x="184" y="151" width="94" height="12" fill="url(#signal)" opacity=".38" filter="url(#soft)"/><path d="M184 157H278" stroke="#d9d8ff" stroke-width="1.8"/></g></g>
 <circle cx="288" cy="209" r="3" fill="#8f82e9" class="glow"/>
 <g transform="translate(323 67)"><g class="bot"><ellipse cx="23" cy="76" rx="24" ry="5" fill="#a8a5c7" opacity=".22"/><rect x="5" y="40" width="36" height="31" rx="15" fill="url(#steel)" stroke="#fff"/><rect x="-4" y="0" width="54" height="43" rx="17" fill="url(#case)" stroke="#fff" stroke-width="1.5"/><rect x="3" y="8" width="40" height="27" rx="11" fill="#232438"/><g class="eyes" fill="#bab7ff"><rect x="12" y="17" width="7" height="10" rx="3.5"/><rect x="27" y="17" width="7" height="10" rx="3.5"/></g><circle cx="23" cy="53" r="4" fill="#a29ae4" class="glow"/><g transform="translate(5 48)"><path d="M0 0L-14 11L-21 4" fill="none" stroke="#a4a5c1" stroke-width="7" stroke-linecap="round" class="arm"/></g><path d="M41 48l10 9" stroke="#a4a5c1" stroke-width="7" stroke-linecap="round"/></g></g>
 <g transform="translate(52 102)"><rect width="76" height="38" rx="10" fill="#fff" fill-opacity=".6" stroke="#fff"/><path d="M10 11H42M10 18H33M10 25H38" stroke="#b9bbd1" stroke-width="2" stroke-linecap="round"/><rect x="52" y="11" width="14" height="14" rx="4" fill="#d0cef0"/></g>
 </g>
-<g class="sans" text-anchor="middle"><text x="152" y="608" font-size="11" letter-spacing="1.1" fill="#77758b">01 / INPUT</text><text x="152" y="631" font-size="20" font-weight="700" letter-spacing="-.4" fill="#1d1d1f">Raw data.</text><text x="152" y="650" font-size="13" fill="#66666e">APIs · SQL · files</text><text x="380" y="474" font-size="11" letter-spacing="1.1" fill="#77758b">02 / PROCESS</text><text x="380" y="499" font-size="20" font-weight="700" letter-spacing="-.4" fill="#1d1d1f">Automation.</text><text x="380" y="520" font-size="13" fill="#66666e">Logic · processing</text><text x="608" y="474" font-size="11" letter-spacing="1.1" fill="#77758b">03 / OUTPUT</text><text x="608" y="499" font-size="20" font-weight="700" letter-spacing="-.4" fill="#1d1d1f">Results.</text><text x="608" y="520" font-size="13" fill="#66666e">Insights · actions</text></g>
 </svg>
