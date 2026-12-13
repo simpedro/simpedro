@@ -27,6 +27,12 @@ I build practical solutions that connect systems, reduce manual work and make op
 - **Operational intelligence** — transforming metrics into useful monitoring and decision support.
 - **Engineering practices** — structured logging, error handling, documentation and performance optimization.
 
+## Contribution activity
+
+<p align="center">
+  <img src="assets/contributions.svg" alt="GitHub contribution animation, refreshed daily after the workflow runs." width="100%" />
+</p>
+
 ## Portfolio
 
 This space is dedicated to personal projects, technical experiments and reusable automation patterns. Examples will use public or synthetic datasets rather than confidential business information.
