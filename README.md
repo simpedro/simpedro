@@ -1,31 +1,41 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Pedro | Automation &amp; Data Analyst — Connecting systems, simplifying processes, turning data into action." width="100%" />
+  <img src="assets/hero.svg" alt="Pedro | personal command center" width="100%" />
 </p>
-
-## About me
-
-I'm Pedro, an analyst based in Brazil working at the intersection of **process automation, data analytics and operational intelligence**.
-
-I build practical solutions that connect systems, reduce manual work and make operational data more useful. My focus is on reliable integrations, maintainable code and measurable business value.
-
-## How I approach problems
 
 <p align="center">
-  <img src="assets/flow.svg" alt="Integrate systems and data, automate workflows, analyze KPIs and deliver reliable operations." width="100%" />
+  <b>Automation &amp; Data Analyst</b> · Brazil · process automation · systems integration · operational intelligence
 </p>
 
-## Technology stack
+## Who I am
+
+I'm Pedro — someone who enjoys turning operational complexity into clear and useful systems.
+
+My work sits at the intersection of **automation, data and business operations**. I like designing flows that reduce manual work, connect tools that were never meant to talk to each other, and turn scattered information into something a team can actually use.
 
 <p align="center">
-  <img src="assets/stack.svg" alt="Python, JavaScript, Google Apps Script, SQL Server, Power BI, Excel, Google Sheets, REST APIs, OAuth 2.0, Microsoft Graph, JSON and Webhooks." width="100%" />
+  <img src="assets/signature.svg" alt="Personal signature statement" width="100%" />
 </p>
 
-## Focus areas
+## My operating mode
 
-- **Process automation** — reducing repetitive work through reliable, maintainable workflows.
-- **API integrations** — connecting platforms and enabling structured data exchange.
-- **Operational intelligence** — transforming metrics into useful monitoring and decision support.
-- **Engineering practices** — structured logging, error handling, documentation and performance optimization.
+<p align="center">
+  <img src="assets/flow.svg" alt="Four-stage operating mode: decode, design, automate and elevate." width="100%" />
+</p>
+
+## Technology orbit
+
+<p align="center">
+  <img src="assets/stack.svg" alt="Technology orbit around Pedro's core capabilities." width="100%" />
+</p>
+
+**Toolkit:** Python · JavaScript · Google Apps Script · SQL Server · Power BI · Google Sheets · REST APIs · OAuth 2.0 · Microsoft Graph · JSON · Webhooks.
+
+## What I build
+
+- **Automation flows** that remove repetitive effort and improve reliability.
+- **API and system integrations** that connect platforms, identities and data.
+- **Operational dashboards and monitoring layers** that make KPIs easier to track.
+- **Decision-support tools** that turn raw numbers into action.
 
 ## Contribution activity
 
@@ -33,10 +43,12 @@ I build practical solutions that connect systems, reduce manual work and make op
   <img src="assets/contributions.svg" alt="GitHub contribution animation, refreshed daily after the workflow runs." width="100%" />
 </p>
 
-## Portfolio
+## Portfolio note
 
-This space is dedicated to personal projects, technical experiments and reusable automation patterns. Examples will use public or synthetic datasets rather than confidential business information.
+This profile is where I will publish personal experiments, portfolio projects and reusable automation ideas.
+
+I do **not** expose confidential company information here — examples are adapted, fictionalized or built with public/synthetic data.
 
 ---
 
-<p align="center"><sub>BUILD WITH PURPOSE · AUTOMATE WITH INTENT · IMPROVE CONTINUOUSLY</sub></p>
+<p align="center"><sub>DESIGN CLEAR FLOWS · AUTOMATE WITH INTENT · IMPROVE WHAT MATTERS</sub></p>
