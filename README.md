@@ -1,54 +1,18 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="Pedro | personal command center" width="100%" />
-</p>
+<!-- Simply Engineered · original SVG portfolio design -->
+<p align="center"><img src="assets/simply/hero.svg" width="100%" alt="Meet Pedro. Complexity. Made simple. Automation, data and connected systems. Thoughtfully engineered to make work better." /></p>
 
-<p align="center">
-  <b>Automation &amp; Data Analyst</b> · Brazil · process automation · systems integration · operational intelligence
-</p>
+<p align="center"><img src="assets/simply/philosophy.svg" width="100%" alt="Less effort. More impact. I believe technology should make complex things feel effortless." /></p>
 
-## Who I am
+<p align="center"><img src="assets/simply/capabilities.svg" width="100%" alt="Powerfully simple: automation, intelligence and connected systems." /></p>
 
-I'm Pedro — someone who enjoys turning operational complexity into clear and useful systems.
+<p align="center"><img src="assets/simply/toolkit.svg" width="100%" alt="Technology toolkit: Python, SQL Server, JavaScript, REST APIs, Power BI, Apps Script, Google Sheets, OAuth 2.0, Microsoft Graph, JSON and Webhooks." /></p>
 
-My work sits at the intersection of **automation, data and business operations**. I like designing flows that reduce manual work, connect tools that were never meant to talk to each other, and turn scattered information into something a team can actually use.
+<details>
+<summary>About Pedro &amp; contribution activity</summary>
 
-<p align="center">
-  <img src="assets/signature.svg" alt="Personal signature statement" width="100%" />
-</p>
+I'm Pedro, an automation and data analyst based in Brazil. I build reliable workflows, integrate systems and turn operational data into useful insights. My personal portfolio uses public or synthetic data, not confidential corporate information.
 
-## My operating mode
+<p align="center"><img src="assets/contributions.svg" width="100%" alt="GitHub contribution activity; updated by the contribution workflow." /></p>
+</details>
 
-<p align="center">
-  <img src="assets/flow.svg" alt="Four-stage operating mode: decode, design, automate and elevate." width="100%" />
-</p>
-
-## Technology orbit
-
-<p align="center">
-  <img src="assets/stack.svg" alt="Technology orbit around Pedro's core capabilities." width="100%" />
-</p>
-
-**Toolkit:** Python · JavaScript · Google Apps Script · SQL Server · Power BI · Google Sheets · REST APIs · OAuth 2.0 · Microsoft Graph · JSON · Webhooks.
-
-## What I build
-
-- **Automation flows** that remove repetitive effort and improve reliability.
-- **API and system integrations** that connect platforms, identities and data.
-- **Operational dashboards and monitoring layers** that make KPIs easier to track.
-- **Decision-support tools** that turn raw numbers into action.
-
-## Contribution activity
-
-<p align="center">
-  <img src="assets/contributions.svg" alt="GitHub contribution animation, refreshed daily after the workflow runs." width="100%" />
-</p>
-
-## Portfolio note
-
-This profile is where I will publish personal experiments, portfolio projects and reusable automation ideas.
-
-I do **not** expose confidential company information here — examples are adapted, fictionalized or built with public/synthetic data.
-
----
-
-<p align="center"><sub>DESIGN CLEAR FLOWS · AUTOMATE WITH INTENT · IMPROVE WHAT MATTERS</sub></p>
+<p align="center"><img src="assets/simply/footer.svg" width="100%" alt="Always evolving. Made with curiosity. Built with purpose. simpedro." /></p>
