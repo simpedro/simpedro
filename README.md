@@ -3,6 +3,8 @@
 
 <p align="center"><img src="assets/simply/philosophy.svg" width="100%" alt="Less effort. More impact. I believe technology should make complex things feel effortless." /></p>
 
+<p align="center"><img src="assets/simply/engine.svg" width="100%" alt="Intelligence in motion. The SIM Engine and SIM.bot transform raw data from APIs, SQL and files into automated insights and actions." /></p>
+
 <p align="center"><img src="assets/simply/capabilities.svg" width="100%" alt="Powerfully simple: automation, intelligence and connected systems." /></p>
 
 <p align="center"><img src="assets/simply/toolkit.svg" width="100%" alt="Technology toolkit: Python, SQL Server, JavaScript, REST APIs, Power BI, Apps Script, Google Sheets, OAuth 2.0, Microsoft Graph, JSON and Webhooks." /></p>
